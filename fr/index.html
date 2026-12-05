@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeroless – Calculatrice et convertisseur de devises Android</title>
+<meta name="description" content="Tape 5k, obtiens 5 000. Zeroless est une calculatrice Android gratuite qui comprend k, M et Md, convertit plus de 160 devises, même hors ligne, et les unités.">
+<link rel="canonical" href="https://corementora.github.io/fr/">
+<link rel="alternate" hreflang="en" href="https://corementora.github.io/">
+<link rel="alternate" hreflang="fr" href="https://corementora.github.io/fr/">
+<link rel="alternate" hreflang="x-default" href="https://corementora.github.io/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/img/zeroless/apple-touch-icon.png">
+<meta name="theme-color" content="#2e5bff">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Corementora">
+<meta property="og:title" content="Zeroless – Calculatrice et convertisseur de devises Android">
+<meta property="og:description" content="Tape 5k, obtiens 5 000. Une calculatrice gratuite qui comprend k, M et Md, avec convertisseurs de devises et d’unités.">
+<meta property="og:url" content="https://corementora.github.io/fr/">
+<meta property="og:image" content="https://corementora.github.io/img/zeroless/og-1024x500.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zeroless – Calculatrice et convertisseur de devises Android">
+<meta name="twitter:description" content="Tape 5k, obtiens 5 000. Une calculatrice gratuite qui comprend k, M et Md, avec convertisseurs de devises et d’unités.">
+<meta name="twitter:image" content="https://corementora.github.io/img/zeroless/og-1024x500.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://corementora.github.io/fr/#page",
+      "url": "https://corementora.github.io/fr/",
+      "name": "Zeroless – Calculatrice et convertisseur de devises Android",
+      "inLanguage": "fr",
+      "isPartOf": {
+        "@id": "https://corementora.github.io/#website"
+      },
+      "about": {
+        "@id": "https://corementora.github.io/#zeroless"
+      },
+      "publisher": {
+        "@id": "https://corementora.github.io/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://corementora.github.io/fr/#faq",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qu’est-ce que Zeroless ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zeroless est une calculatrice Android gratuite qui lit les nombres comme tu les écris. Tape 5k et elle comprend 5 000 ; tape 1,5M et elle comprend 1 500 000. Elle convertit aussi les devises et les unités avec le même clavier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zeroless est-elle gratuite ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Zeroless est gratuite, avec des publicités discrètes. Zeroless Pro est un achat unique facultatif qui retire les publicités pour toujours et soutient un développeur indépendant. Il coûte 1,99 $ US aux États-Unis, et Google Play affiche le prix dans ta devise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment fonctionnent les raccourcis k, M et Md ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "k veut dire mille, M million, Md (ou B) milliard et T billion. Les deux écritures décimales fonctionnent (1,5k ou 1.5k), et tu peux écrire 2k5 pour 2 500. Les raccourcis marchent dans la calculatrice et dans les deux convertisseurs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le convertisseur de devises fonctionne-t-il hors ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Zeroless télécharge les taux au plus environ une fois par jour et les garde sur ton téléphone. Sans connexion, le convertisseur continue de fonctionner avec les derniers taux et affiche leur date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "D’où viennent les taux de change ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les taux viennent d’ExchangeRate-API et sont mis à jour chaque jour. Ils sont indicatifs et ne doivent pas servir à de vraies transactions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zeroless existe-t-elle sur iPhone ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas encore. Zeroless est disponible pour Android sur Google Play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zeroless recueille-t-elle mes données ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aucun compte n’est nécessaire et tes calculs restent sur ton téléphone. La version gratuite affiche des publicités de Google AdMob, qui recueille certaines données de l’appareil, comme l’explique la politique de confidentialité."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root { --bg:#f4f5f7; --surface:#ffffff; --text:#16181d; --muted:#5b6270; --accent:#2e5bff; --border:#e2e5ea; --chip:#fff1de; --chipText:#a1520b; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e1014; --surface:#171a20; --text:#f2f4f7; --muted:#9aa3af; --accent:#7d9bff; --border:#2a2f38; --chip:#3a2a14; --chipText:#f5b867; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+  .lang { text-align:right; font-size:14px; margin:0 0 8px; }
+  .hero { display:flex; gap:20px; align-items:center; margin-bottom:8px; }
+  .hero img { width:88px; height:88px; border-radius:22px; flex:none; }
+  h1 { font-size:36px; line-height:1.15; letter-spacing:-0.5px; margin:0; }
+  .tagline { font-size:20px; color:var(--muted); margin:6px 0 0; }
+  h2 { font-size:24px; margin:40px 0 10px; }
+  h3 { font-size:18px; margin:22px 0 4px; }
+  p { margin:0 0 12px; }
+  .lead { font-size:18px; margin:20px 0; }
+  .cta { display:inline-block; background:#2e5bff; color:#fff; text-decoration:none; font-weight:700; border-radius:12px; padding:12px 20px; margin:4px 0 8px; }
+  .note { font-size:14px; color:var(--muted); }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:8px 20px; margin:16px 0; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  caption { text-align:left; font-weight:700; padding:10px 0 4px; }
+  th, td { text-align:left; padding:9px 0; border-bottom:1px solid var(--border); }
+  th { font-size:14px; color:var(--muted); font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  td:last-child, th:last-child { text-align:right; }
+  code { background:var(--chip); color:var(--chipText); border-radius:6px; padding:2px 8px; font-weight:600; font-size:16px; }
+  ul { padding-left:22px; margin:0 0 12px; }
+  li { margin:4px 0; }
+  .shots { display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; margin:20px 0; }
+  .shots img { width:100%; height:auto; border-radius:14px; border:1px solid var(--border); }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); display:flex; gap:16px; flex-wrap:wrap; }
+  a { color:var(--accent); }
+  @media (max-width:520px) { h1 { font-size:30px; } .hero img { width:64px; height:64px; border-radius:16px; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="lang"><a href="/" hreflang="en" lang="en">English</a></p>
+
+  <header class="hero">
+    <img src="/img/zeroless/icon-192.png" width="88" height="88" alt="Icône de Zeroless : un petit clavier avec les touches plus, moins, k et égal">
+    <div>
+      <h1>Zeroless : la calculatrice qui comprend 5k</h1>
+      <p class="tagline">Tape 5k, obtiens 5 000. Maintenant avec convertisseurs de devises et d’unités.</p>
+    </div>
+  </header>
+
+  <p class="lead">Zeroless est une calculatrice Android gratuite qui lit les nombres comme tu les écris. Tape <code>5k</code> et elle comprend 5 000 ; ajoute 15 % à un prix, convertis 2k CAD en euros ou 42,195 km en milles, avec le même clavier.</p>
+  <p><a class="cta" href="https://play.google.com/store/apps/details?id=com.corementora.zeroless&amp;hl=fr">Disponible sur Google Play</a></p>
+  <p class="note">Gratuite avec publicités discrètes · Android · Français et anglais</p>
+
+  <div class="card">
+    <table>
+      <caption>Ce que tu tapes, ce que tu obtiens</caption>
+      <thead><tr><th scope="col">Tu tapes</th><th scope="col">Zeroless donne</th></tr></thead>
+      <tbody>
+        <tr><td><code>5k + 15 %</code></td><td>5 750</td></tr>
+        <tr><td><code>5k − 10 %</code></td><td>4 500</td></tr>
+        <tr><td><code>20 % de 5k</code></td><td>1 000</td></tr>
+        <tr><td><code>1,25M × 2</code></td><td>2 500 000</td></tr>
+        <tr><td><code>2k5 × 12</code></td><td>30 000</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="shots">
+    <img src="/img/zeroless/screenshot-1-shortcuts.jpg" width="540" height="960" loading="lazy" alt="Calculatrice Zeroless affichant 5k + 15 % = 5,75k">
+    <img src="/img/zeroless/screenshot-2-currency.jpg" width="540" height="960" loading="lazy" alt="Convertisseur de devises Zeroless : 2k + 500 dollars canadiens en euros">
+    <img src="/img/zeroless/screenshot-3-units.jpg" width="540" height="960" loading="lazy" alt="Convertisseur d’unités Zeroless : 42,195 km = 26,2188 mi">
+  </div>
+  <p class="note">Captures de la version anglaise ; l’application est entièrement en français aussi.</p>
+
+  <h2>Des raccourcis au lieu des zéros</h2>
+  <ul>
+    <li><strong>k</strong> = mille, <strong>M</strong> = million, <strong>Md</strong> (ou B) = milliard, <strong>T</strong> = billion.</li>
+    <li>Les deux écritures décimales fonctionnent : <code>1,5k</code> ou <code>1.5k</code>. Les formes compactes aussi : <code>2k5</code> = 2 500, <code>1M2</code> = 1 200 000.</li>
+    <li>Les séparateurs de milliers sont compris : 5 000, 5,000 et 5.000.</li>
+    <li>« rép » reprend le résultat précédent.</li>
+  </ul>
+
+  <h2>Des pourcentages logiques</h2>
+  <p>Ajoute les taxes ou le pourboire avec <code>5k + 15 %</code>, applique un rabais avec <code>5k − 10 %</code> ou calcule une part avec <code>20 % de 5k</code>. Le résultat s’affiche en forme abrégée (1,25M), complète (1 250 000) ou en lettres, pratique pour les chèques.</p>
+
+  <h2>Convertisseur de devises : plus de 160 devises, même hors ligne</h2>
+  <p>Choisis deux devises, tape un montant et vois la conversion tout de suite. Les raccourcis et les opérations marchent aussi : <code>2k + 500</code> en dollars canadiens devient des euros, des dirhams ou des dollars américains en une étape.</p>
+  <ul>
+    <li>Plus de 160 devises, avec recherche par code ou par nom.</li>
+    <li>Taux mis à jour chaque jour et gardés sur ton téléphone : le convertisseur fonctionne hors ligne.</li>
+    <li>Le taux unitaire et la date des taux sont toujours affichés.</li>
+  </ul>
+
+  <h2>Convertisseur d’unités</h2>
+  <p>Cinq catégories, chacune entre le système métrique et les unités américaines ou impériales :</p>
+  <ul>
+    <li><strong>Longueur</strong> : km, m, cm, mm, milles, verges, pieds, pouces, milles marins. Exemple : 42,195 km = 26,22 mi.</li>
+    <li><strong>Poids</strong> : kg, g, mg, tonnes, livres, onces, stones. Exemple : 1 kg = 2,20 lb.</li>
+    <li><strong>Température</strong> : °C, °F et kelvin. Exemple : 100 °C = 212 °F.</li>
+    <li><strong>Volume</strong> : litres, millilitres, mètres cubes, gallons US et impériaux, tasses, cuillères à soupe et à thé, onces liquides. Exemple : 1 gallon US = 3,79 L.</li>
+    <li><strong>Surface</strong> : m², km², hectares, acres, pieds carrés, verges, pouces et milles carrés. Exemple : 1 acre = 4 047 m².</li>
+  </ul>
+
+  <h2>Rapide à changer, prête dès l’ouverture</h2>
+  <p>Glisse ou touche pour passer de la Calculatrice aux Devises et aux Unités, et choisis dans les Réglages celui qui s’ouvre en premier. L’historique reste sur ton appareil, avec épinglage, copie et partage, en français ou en anglais, en thème clair ou sombre.</p>
+
+  <h2>Prix</h2>
+  <p>Zeroless est gratuite, avec des publicités discrètes. <strong>Zeroless Pro</strong> est un achat unique qui retire les publicités pour toujours et soutient un développeur indépendant : 1,99 $ US aux États-Unis, avec le prix local affiché sur Google Play. Aucun abonnement.</p>
+
+  <h2>Confidentialité</h2>
+  <p>Aucun compte, aucune inscription. Tes calculs restent sur ton téléphone. Le convertisseur de devises télécharge les taux sans envoyer aucune donnée personnelle. Tous les détails sont dans la <a href="/privacy.html#fr">politique de confidentialité</a>.</p>
+
+  <h2>Questions fréquentes</h2>
+  <h3>Qu’est-ce que Zeroless ?</h3>
+  <p>Zeroless est une calculatrice Android gratuite qui lit les nombres comme tu les écris. Tape 5k et elle comprend 5 000 ; tape 1,5M et elle comprend 1 500 000. Elle convertit aussi les devises et les unités avec le même clavier.</p>
+  <h3>Zeroless est-elle gratuite ?</h3>
+  <p>Oui. Zeroless est gratuite, avec des publicités discrètes. Zeroless Pro est un achat unique facultatif qui retire les publicités pour toujours et soutient un développeur indépendant. Il coûte 1,99 $ US aux États-Unis, et Google Play affiche le prix dans ta devise.</p>
+  <h3>Comment fonctionnent les raccourcis k, M et Md ?</h3>
+  <p>k veut dire mille, M million, Md (ou B) milliard et T billion. Les deux écritures décimales fonctionnent (1,5k ou 1.5k), et tu peux écrire 2k5 pour 2 500. Les raccourcis marchent dans la calculatrice et dans les deux convertisseurs.</p>
+  <h3>Le convertisseur de devises fonctionne-t-il hors ligne ?</h3>
+  <p>Oui. Zeroless télécharge les taux au plus environ une fois par jour et les garde sur ton téléphone. Sans connexion, le convertisseur continue de fonctionner avec les derniers taux et affiche leur date.</p>
+  <h3>D’où viennent les taux de change ?</h3>
+  <p>Les taux viennent d’ExchangeRate-API et sont mis à jour chaque jour. Ils sont indicatifs et ne doivent pas servir à de vraies transactions.</p>
+  <h3>Zeroless existe-t-elle sur iPhone ?</h3>
+  <p>Pas encore. Zeroless est disponible pour Android sur Google Play.</p>
+  <h3>Zeroless recueille-t-elle mes données ?</h3>
+  <p>Aucun compte n’est nécessaire et tes calculs restent sur ton téléphone. La version gratuite affiche des publicités de Google AdMob, qui recueille certaines données de l’appareil, comme l’explique la politique de confidentialité.</p>
+
+  <h2>À propos de Corementora</h2>
+  <p>Corementora est un développeur indépendant qui crée de petites applications utiles au quotidien. Zeroless est notre calculatrice ; <a href="/passby/">PassBy</a> est une liste d’achats qui te fait signe quand tu passes près d’un magasin qui vend ce qu’il te faut. Questions ou idées : <a href="mailto:corementora@gmail.com">corementora@gmail.com</a>.</p>
+
+  <p><a class="cta" href="https://play.google.com/store/apps/details?id=com.corementora.zeroless&amp;hl=fr">Télécharger Zeroless sur Google Play</a></p>
+
+  <footer>
+    <span>© 2026 Corementora</span>
+    <a href="/privacy.html#fr">Politique de confidentialité</a>
+    <a href="/" hreflang="en" lang="en">English version</a>
+    <a href="/passby/">PassBy</a>
+    <a href="mailto:corementora@gmail.com">Contact</a>
+  </footer>
+</main>
+</body>
+</html>

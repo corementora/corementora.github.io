@@ -3,49 +3,257 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zeroless – Type 5k, get 5,000</title>
-<meta name="description" content="Zeroless is a calculator that understands shortcuts: 5k, 1.5M, 5k + 15%, 20% of 5k.">
+<title>Zeroless – Calculator &amp; Currency Converter for Android</title>
+<meta name="description" content="Type 5k, get 5,000. Zeroless is a free Android calculator that understands k, M and B, converts 160+ currencies, even offline, and units like km to miles.">
+<link rel="canonical" href="https://corementora.github.io/">
+<link rel="alternate" hreflang="en" href="https://corementora.github.io/">
+<link rel="alternate" hreflang="fr" href="https://corementora.github.io/fr/">
+<link rel="alternate" hreflang="x-default" href="https://corementora.github.io/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/img/zeroless/apple-touch-icon.png">
+<meta name="theme-color" content="#2e5bff">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Corementora">
+<meta property="og:title" content="Zeroless – Calculator &amp; Currency Converter for Android">
+<meta property="og:description" content="Type 5k, get 5,000. A free calculator that understands k, M and B, with currency and unit converters.">
+<meta property="og:url" content="https://corementora.github.io/">
+<meta property="og:image" content="https://corementora.github.io/img/zeroless/og-1024x500.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_CA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zeroless – Calculator &amp; Currency Converter for Android">
+<meta name="twitter:description" content="Type 5k, get 5,000. A free calculator that understands k, M and B, with currency and unit converters.">
+<meta name="twitter:image" content="https://corementora.github.io/img/zeroless/og-1024x500.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://corementora.github.io/#org",
+      "name": "Corementora",
+      "url": "https://corementora.github.io/",
+      "logo": "https://corementora.github.io/img/zeroless/icon-192.png",
+      "email": "corementora@gmail.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://corementora.github.io/#website",
+      "url": "https://corementora.github.io/",
+      "name": "Corementora",
+      "publisher": { "@id": "https://corementora.github.io/#org" },
+      "inLanguage": ["en", "fr"]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://corementora.github.io/#zeroless",
+      "name": "Zeroless Calculator",
+      "alternateName": "Zeroless",
+      "description": "A calculator that understands shortcuts like 5k, 1.5M and 5k + 15%, with a currency converter for 160+ currencies that works offline and a unit converter for length, weight, temperature, volume and area.",
+      "operatingSystem": "Android",
+      "applicationCategory": "UtilitiesApplication",
+      "inLanguage": ["en", "fr"],
+      "url": "https://corementora.github.io/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.corementora.zeroless",
+      "image": "https://corementora.github.io/img/zeroless/icon-192.png",
+      "screenshot": [
+        "https://corementora.github.io/img/zeroless/screenshot-1-shortcuts.jpg",
+        "https://corementora.github.io/img/zeroless/screenshot-2-currency.jpg",
+        "https://corementora.github.io/img/zeroless/screenshot-3-units.jpg"
+      ],
+      "featureList": [
+        "Shortcuts k, M, B and T: type 5k to get 5,000",
+        "Percentages: 5k + 15%, 5k − 10%, 20% of 5k",
+        "Currency converter with 160+ currencies, daily rates, works offline",
+        "Unit converter: length, weight, temperature, volume, area",
+        "History with pinning, copy and share",
+        "English and French, light and dark themes"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://corementora.github.io/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://corementora.github.io/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Zeroless?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Zeroless is a free Android calculator that reads numbers the way you write them. Type 5k and it understands 5,000; type 1.5M and it understands 1,500,000. It also converts currencies and units with the same keypad." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Zeroless free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Zeroless is free with discreet ads. Zeroless Pro is an optional one-time purchase that removes ads forever and supports an independent developer. It costs US$1.99 in the United States, and Google Play shows the price in your local currency." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do the k, M and B shortcuts work?",
+          "acceptedAnswer": { "@type": "Answer", "text": "k means thousand, M million, B billion and T trillion. Both decimal styles work (1.5k or 1,5k), and you can write 2k5 for 2,500. Shortcuts work in the calculator and in both converters." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the currency converter work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Zeroless downloads exchange rates at most about once a day and keeps them on your phone. Without a connection, the converter keeps working with the last rates and shows their date." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do the exchange rates come from?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Rates come from ExchangeRate-API and are updated daily. They are indicative and should not be used for actual transactions." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Zeroless available on iPhone?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Zeroless is currently available for Android on Google Play." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Zeroless collect my data?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No account is needed and your calculations stay on your phone. The free version shows ads from Google AdMob, which collects some device data as explained in the privacy policy." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
   :root { --bg:#f4f5f7; --surface:#ffffff; --text:#16181d; --muted:#5b6270; --accent:#2e5bff; --border:#e2e5ea; --chip:#fff1de; --chipText:#a1520b; }
   @media (prefers-color-scheme: dark) { :root { --bg:#0e1014; --surface:#171a20; --text:#f2f4f7; --muted:#9aa3af; --accent:#7d9bff; --border:#2a2f38; --chip:#3a2a14; --chipText:#f5b867; } }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:48px 16px 64px; }
-  h1 { font-size:40px; letter-spacing:-0.5px; margin:0; }
-  .tagline { font-size:20px; color:var(--muted); margin:4px 0 32px; }
-  .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:20px; margin-bottom:16px; }
-  .row { display:flex; justify-content:space-between; gap:12px; padding:8px 0; border-bottom:1px solid var(--border); font-variant-numeric:tabular-nums; }
-  .row:last-child { border-bottom:0; }
-  .row code { background:var(--chip); color:var(--chipText); border-radius:6px; padding:2px 8px; font-weight:600; }
-  ul { padding-left:20px; }
-  footer { margin-top:40px; font-size:14px; color:var(--muted); display:flex; gap:16px; flex-wrap:wrap; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+  .lang { text-align:right; font-size:14px; margin:0 0 8px; }
+  .hero { display:flex; gap:20px; align-items:center; margin-bottom:8px; }
+  .hero img { width:88px; height:88px; border-radius:22px; flex:none; }
+  h1 { font-size:36px; line-height:1.15; letter-spacing:-0.5px; margin:0; }
+  .tagline { font-size:20px; color:var(--muted); margin:6px 0 0; }
+  h2 { font-size:24px; margin:40px 0 10px; }
+  h3 { font-size:18px; margin:22px 0 4px; }
+  p { margin:0 0 12px; }
+  .lead { font-size:18px; margin:20px 0; }
+  .cta { display:inline-block; background:#2e5bff; color:#fff; text-decoration:none; font-weight:700; border-radius:12px; padding:12px 20px; margin:4px 0 8px; }
+  .note { font-size:14px; color:var(--muted); }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:8px 20px; margin:16px 0; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  caption { text-align:left; font-weight:700; padding:10px 0 4px; }
+  th, td { text-align:left; padding:9px 0; border-bottom:1px solid var(--border); }
+  th { font-size:14px; color:var(--muted); font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  td:last-child, th:last-child { text-align:right; }
+  code { background:var(--chip); color:var(--chipText); border-radius:6px; padding:2px 8px; font-weight:600; font-size:16px; }
+  ul { padding-left:22px; margin:0 0 12px; }
+  li { margin:4px 0; }
+  .shots { display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; margin:20px 0; }
+  .shots img { width:100%; height:auto; border-radius:14px; border:1px solid var(--border); }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); display:flex; gap:16px; flex-wrap:wrap; }
   a { color:var(--accent); }
+  @media (max-width:520px) { h1 { font-size:30px; } .hero img { width:64px; height:64px; border-radius:16px; } }
 </style>
 </head>
 <body>
 <main>
-  <h1>Zeroless</h1>
-  <p class="tagline">Type 5k, get 5,000.</p>
+  <p class="lang"><a href="/fr/" hreflang="fr" lang="fr">Français</a></p>
+
+  <header class="hero">
+    <img src="/img/zeroless/icon-192.png" width="88" height="88" alt="Zeroless app icon: a small keypad with plus, minus, k and equals keys">
+    <div>
+      <h1>Zeroless: the calculator that understands 5k</h1>
+      <p class="tagline">Type 5k, get 5,000. Now with currency and unit converters.</p>
+    </div>
+  </header>
+
+  <p class="lead">Zeroless is a free Android calculator that reads numbers the way you write them. Type <code>5k</code> and it understands 5,000; add 15% to a price, convert 2k CAD to euros or 42.195 km to miles, all with the same keypad.</p>
+  <p><a class="cta" href="https://play.google.com/store/apps/details?id=com.corementora.zeroless">Get it on Google Play</a></p>
+  <p class="note">Free with discreet ads · Android · English and French</p>
 
   <div class="card">
-    <div class="row"><code>5k + 15%</code><span>= 5,750</span></div>
-    <div class="row"><code>1.25M x 2</code><span>= 2,500,000</span></div>
-    <div class="row"><code>20% of 5k</code><span>= 1,000</span></div>
-    <div class="row"><code>2k5 x 12</code><span>= 30,000</span></div>
+    <table>
+      <caption>What you type, what you get</caption>
+      <thead><tr><th scope="col">You type</th><th scope="col">Zeroless gives</th></tr></thead>
+      <tbody>
+        <tr><td><code>5k + 15%</code></td><td>5,750</td></tr>
+        <tr><td><code>5k − 10%</code></td><td>4,500</td></tr>
+        <tr><td><code>20% of 5k</code></td><td>1,000</td></tr>
+        <tr><td><code>1.25M × 2</code></td><td>2,500,000</td></tr>
+        <tr><td><code>2k5 × 12</code></td><td>30,000</td></tr>
+      </tbody>
+    </table>
   </div>
 
-  <div class="card">
-    <ul>
-      <li>Shortcuts k, M, B (or Md) and T, with 1.5k or 1,5k.</li>
-      <li>Results in short form (1.25M), in full, or in words.</li>
-      <li>Offline history with pinning, copy and share.</li>
-      <li>English and French, light and dark themes.</li>
-    </ul>
+  <div class="shots">
+    <img src="/img/zeroless/screenshot-1-shortcuts.jpg" width="540" height="960" loading="lazy" alt="Zeroless calculator showing 5k + 15% = 5.75k">
+    <img src="/img/zeroless/screenshot-2-currency.jpg" width="540" height="960" loading="lazy" alt="Zeroless currency converter converting 2k + 500 Canadian dollars to euros">
+    <img src="/img/zeroless/screenshot-3-units.jpg" width="540" height="960" loading="lazy" alt="Zeroless unit converter showing 42.195 km = 26.2188 mi">
   </div>
+
+  <h2>Shortcuts instead of zeros</h2>
+  <ul>
+    <li><strong>k</strong> = thousand, <strong>M</strong> = million, <strong>B</strong> = billion, <strong>T</strong> = trillion.</li>
+    <li>Both decimal styles work: <code>1.5k</code> or <code>1,5k</code>. Compact forms too: <code>2k5</code> = 2,500, <code>1M2</code> = 1,200,000.</li>
+    <li>Thousands separators are understood: 5,000, 5 000 and 5.000.</li>
+    <li>Use <strong>ans</strong> to continue from the previous result.</li>
+  </ul>
+
+  <h2>Percentages that make sense</h2>
+  <p>Add tax or a tip with <code>5k + 15%</code>, apply a discount with <code>5k − 10%</code>, or find a share with <code>20% of 5k</code>. Results appear in short form (1.25M), in full (1,250,000) or in words, handy for cheques.</p>
+
+  <h2>Currency converter: 160+ currencies, even offline</h2>
+  <p>Pick two currencies, type an amount and see the converted value instantly. Shortcuts and operations work here too, so <code>2k + 500</code> in Canadian dollars becomes euros, dirhams or US dollars in one step.</p>
+  <ul>
+    <li>More than 160 currencies, with search by code or name.</li>
+    <li>Rates are updated daily and kept on your phone, so the converter keeps working offline.</li>
+    <li>The unit rate and the date of the rates are always shown.</li>
+  </ul>
+
+  <h2>Unit converter</h2>
+  <p>Five categories, each converting between metric and US or imperial units:</p>
+  <ul>
+    <li><strong>Length</strong>: km, m, cm, mm, miles, yards, feet, inches, nautical miles. Example: 42.195 km = 26.22 mi.</li>
+    <li><strong>Weight</strong>: kg, g, mg, tonnes, pounds, ounces, stones. Example: 1 kg = 2.20 lb.</li>
+    <li><strong>Temperature</strong>: °C, °F and kelvin. Example: 100 °C = 212 °F.</li>
+    <li><strong>Volume</strong>: litres, millilitres, cubic metres, US and UK gallons, cups, tablespoons, teaspoons, fluid ounces. Example: 1 US gallon = 3.79 L.</li>
+    <li><strong>Area</strong>: m², km², hectares, acres, square feet, yards, inches and miles. Example: 1 acre = 4,047 m².</li>
+  </ul>
+
+  <h2>Fast to switch, ready when you open it</h2>
+  <p>Swipe or tap between Calculator, Currency and Units, and choose in Settings which one opens first. Your history is saved on your device, with pinning, copy and share, in English or French, with light and dark themes.</p>
+
+  <h2>Price</h2>
+  <p>Zeroless is free with discreet ads. <strong>Zeroless Pro</strong> is a one-time purchase that removes ads forever and supports an independent developer: US$1.99 in the United States, with the local price shown on Google Play. There is no subscription.</p>
+
+  <h2>Privacy</h2>
+  <p>No account and no sign-up. Your calculations stay on your phone. The currency converter downloads exchange rates without sending any personal data. Details are in the <a href="/privacy.html">privacy policy</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>What is Zeroless?</h3>
+  <p>Zeroless is a free Android calculator that reads numbers the way you write them. Type 5k and it understands 5,000; type 1.5M and it understands 1,500,000. It also converts currencies and units with the same keypad.</p>
+  <h3>Is Zeroless free?</h3>
+  <p>Yes. Zeroless is free with discreet ads. Zeroless Pro is an optional one-time purchase that removes ads forever and supports an independent developer. It costs US$1.99 in the United States, and Google Play shows the price in your local currency.</p>
+  <h3>How do the k, M and B shortcuts work?</h3>
+  <p>k means thousand, M million, B billion and T trillion. Both decimal styles work (1.5k or 1,5k), and you can write 2k5 for 2,500. Shortcuts work in the calculator and in both converters.</p>
+  <h3>Does the currency converter work offline?</h3>
+  <p>Yes. Zeroless downloads exchange rates at most about once a day and keeps them on your phone. Without a connection, the converter keeps working with the last rates and shows their date.</p>
+  <h3>Where do the exchange rates come from?</h3>
+  <p>Rates come from ExchangeRate-API and are updated daily. They are indicative and should not be used for actual transactions.</p>
+  <h3>Is Zeroless available on iPhone?</h3>
+  <p>Not yet. Zeroless is currently available for Android on Google Play.</p>
+  <h3>Does Zeroless collect my data?</h3>
+  <p>No account is needed and your calculations stay on your phone. The free version shows ads from Google AdMob, which collects some device data as explained in the privacy policy.</p>
+
+  <h2>About Corementora</h2>
+  <p>Corementora is an independent developer making small, focused apps for everyday tasks. Zeroless is our calculator; <a href="/passby/">PassBy</a> is a shopping list that reminds you when you pass by a store that sells what you need. Questions or ideas: <a href="mailto:corementora@gmail.com">corementora@gmail.com</a>.</p>
+
+  <p><a class="cta" href="https://play.google.com/store/apps/details?id=com.corementora.zeroless">Get Zeroless on Google Play</a></p>
 
   <footer>
     <span>© 2026 Corementora</span>
-    <a href="privacy.html">Privacy Policy</a>
-    <a href="privacy.html#fr">Politique de confidentialité</a>
+    <a href="/privacy.html">Privacy policy</a>
+    <a href="/fr/" hreflang="fr" lang="fr">Version française</a>
+    <a href="/passby/">PassBy</a>
     <a href="mailto:corementora@gmail.com">Contact</a>
   </footer>
 </main>
