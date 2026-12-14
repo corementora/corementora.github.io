@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://corementora.github.io/publisher/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<title>Corementora Publisher – Private video publishing tool</title>
+<meta name="description" content="Corementora Publisher is a private, single-user tool that uploads Corementora's own videos to its own YouTube channels using YouTube API Services.">
+<style>
+  :root { --bg:#ffffff; --text:#16181d; --muted:#5b6270; --accent:#2e5bff; --border:#e2e5ea; --card:#f6f7f9; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e1014; --text:#f2f4f7; --muted:#9aa3af; --accent:#7d9bff; --border:#2a2f38; --card:#171a20; } }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:20px; margin:32px 0 8px; }
+  .muted { color:var(--muted); font-size:14px; }
+  a { color:var(--accent); }
+  nav { display:flex; flex-wrap:wrap; gap:16px; margin:16px 0 24px; }
+  .yt { display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid var(--border); border-radius:8px; background:var(--card); font-size:14px; }
+  .yt svg { flex:none; }
+  ol li { margin-bottom:4px; }
+  hr { border:0; border-top:1px solid var(--border); margin:48px 0; }
+  footer { margin-top:48px; font-size:14px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Corementora Publisher</h1>
+  <p class="muted">Private video publishing tool · Developer: Corementora</p>
+  <nav>
+    <a href="#en">English</a><a href="#fr">Français</a>
+    <a href="/publisher/privacy/">Privacy Policy</a>
+    <a href="/publisher/terms/">Terms of Use</a>
+  </nav>
+
+  <p class="yt">
+    <svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l7.5-4.5z" fill="#fff"/></svg>
+    This tool uses YouTube API Services.
+  </p>
+
+  <section id="en" lang="en">
+    <h2>What it is</h2>
+    <p>Corementora Publisher is an internal tool that publishes Corementora's own videos to its own YouTube channels, “Same Night, Two Prayers” and “Get You In”. It runs on a private server and has a single user: the channel owner. It is not offered, sold or distributed to anyone else, and there is no public sign-up.</p>
+
+    <h2>How it works</h2>
+    <ol>
+      <li>The channel owner writes and approves each video (title, description, file, release date) in a private database.</li>
+      <li>When a video is marked as approved, the tool uploads it to the owner's channel through the YouTube Data API, as a scheduled video.</li>
+      <li>The tool stores the returned video ID and link, and sends the owner a weekly email listing the scheduled videos with a link to each one in YouTube Studio.</li>
+      <li>The owner reviews each video in YouTube Studio (including the altered or synthetic content disclosure) before it goes public at the scheduled time.</li>
+    </ol>
+
+    <h2>Google account access</h2>
+    <p>The owner connects each channel once with Google sign-in (OAuth 2.0). The tool only acts on the owner's own channels. Access can be revoked at any time from the <a href="https://myaccount.google.com/permissions">Google account permissions page</a>.</p>
+
+    <h2>Policies</h2>
+    <p>See the <a href="/publisher/privacy/">Privacy Policy</a> and the <a href="/publisher/terms/">Terms of Use</a>. By using this tool you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+  </section>
+
+  <hr>
+
+  <section id="fr" lang="fr">
+    <h2>Présentation</h2>
+    <p>Corementora Publisher est un outil interne qui publie les vidéos de Corementora sur ses propres chaînes YouTube, « Same Night, Two Prayers » et « Get You In ». Il tourne sur un serveur privé et n’a qu’un seul utilisateur : le propriétaire des chaînes. Il n’est ni proposé, ni vendu, ni distribué à quiconque, et il n’y a pas d’inscription publique.</p>
+
+    <h2>Fonctionnement</h2>
+    <ol>
+      <li>Le propriétaire rédige et approuve chaque vidéo (titre, description, fichier, date de sortie) dans une base de données privée.</li>
+      <li>Quand une vidéo est approuvée, l’outil l’envoie sur la chaîne du propriétaire avec l’API YouTube Data, en vidéo programmée.</li>
+      <li>L’outil conserve l’identifiant et le lien de la vidéo, et envoie chaque semaine au propriétaire un courriel listant les vidéos programmées, avec un lien vers chacune dans YouTube Studio.</li>
+      <li>Le propriétaire vérifie chaque vidéo dans YouTube Studio (dont la mention de contenu modifié ou synthétique) avant sa mise en ligne à l’heure prévue.</li>
+    </ol>
+
+    <h2>Accès au compte Google</h2>
+    <p>Le propriétaire connecte chaque chaîne une seule fois avec la connexion Google (OAuth 2.0). L’outil n’agit que sur les chaînes du propriétaire. L’accès peut être révoqué à tout moment sur la <a href="https://myaccount.google.com/permissions">page des autorisations du compte Google</a>.</p>
+
+    <h2>Règles</h2>
+    <p>Voir les <a href="/publisher/privacy/#fr">Règles de confidentialité</a> et les <a href="/publisher/terms/#fr">Conditions d’utilisation</a>. En utilisant cet outil, tu acceptes d’être lié par les <a href="https://www.youtube.com/t/terms">Conditions d’utilisation de YouTube</a>.</p>
+  </section>
+
+  <footer>Corementora · <a href="mailto:corementora@gmail.com">corementora@gmail.com</a> · <a href="/publisher/privacy/">Privacy</a> · <a href="/publisher/terms/">Terms</a></footer>
+</main>
+</body>
+</html>
